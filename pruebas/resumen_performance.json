@@ -1,0 +1,34 @@
+[
+    {
+        "workers": 1,
+        "eventos": 500,
+        "tiempo_segundos": 0.3793,
+        "speedup": 1.0,
+        "log_file": "log_1workers.json",
+        "grafico": "grafico_1workers.png"
+    },
+    {
+        "workers": 2,
+        "eventos": 500,
+        "tiempo_segundos": 0.1405,
+        "speedup": 2.7,
+        "log_file": "log_2workers.json",
+        "grafico": "grafico_2workers.png"
+    },
+    {
+        "workers": 4,
+        "eventos": 500,
+        "tiempo_segundos": 0.1307,
+        "speedup": 2.9,
+        "log_file": "log_4workers.json",
+        "grafico": "grafico_4workers.png"
+    },
+    {
+        "workers": 8,
+        "eventos": 500,
+        "tiempo_segundos": 0.1281,
+        "speedup": 2.96,
+        "log_file": "log_8workers.json",
+        "grafico": "grafico_8workers.png"
+    }
+]

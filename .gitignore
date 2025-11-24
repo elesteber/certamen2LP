@@ -1,0 +1,32 @@
+# Binarios compilados
+*.exe
+*.out
+*.test
+
+# Logs de simulación
+*.log
+simulacion_log.json
+pruebas/log_*.json
+
+# Archivos temporales
+*.tmp
+*.swp
+*~
+
+# Dependencias de Go
+vendor/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
